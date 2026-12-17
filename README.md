@@ -28,9 +28,9 @@ distributed under the BSD 2-clause license. In other words, don't remove
 the attribution or this README.
 
 Authors: 
-1) John O. Woods, Ph.D. (original author)  
+1) Juno S. Woods, Ph.D. (original author)  
 West Virginia University Applied Space Exploration Laboratory  
-john.o.woods@gmail.com  
+juno@translunar.io 
 
 2) Davide Grande  
 University College London (UCL)  
